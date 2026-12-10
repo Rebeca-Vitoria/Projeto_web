@@ -1,5 +1,4 @@
-
-/* Fontes modernas e elegantes do Google Fonts */
+/* Fontes elegantes e modernas */
 @import url('https://googleapis.com');
 
 * {
@@ -19,12 +18,10 @@ body {
     padding: 20px;
     overflow-x: hidden;
     position: relative;
-
-    /* Fundo degradê em múltiplos tons de azul profundo e safira */
     background: radial-gradient(circle at top left, #0284c7 0%, #1e3a8a 45%, #090d16 100%);
 }
 
-/* Detalhes luminosos sutis no fundo (partículas azul-ciano) */
+/* Detalhes luminosos sutis no fundo */
 body::before {
     content: "";
     position: fixed;
@@ -41,7 +38,7 @@ body::before {
     z-index: 0;
 }
 
-/* Título principal <h1> com letra ornamental e brilho azul-celeste */
+/* Título principal */
 h1 {
     position: relative;
     z-index: 1;
@@ -57,7 +54,7 @@ h1 {
     text-align: center;
 }
 
-/* Cartão do Formulário (<form>) em vidro azul translúcido */
+/* Cartão do Formulário */
 form {
     position: relative;
     z-index: 1;
@@ -79,7 +76,6 @@ form {
     color: #bae6fd;
 }
 
-/* Detalhe decorativo brilhante no topo do cartão */
 form::before {
     content: "✦ ✦ ✦";
     display: block;
@@ -91,7 +87,7 @@ form::before {
     opacity: 0.85;
 }
 
-/* Campos de texto (#num_inicial e #num_Final) */
+/* Campos de texto */
 input[type="text"] {
     width: 100%;
     margin-top: 8px;
@@ -112,7 +108,7 @@ input[type="text"]:focus {
     box-shadow: 0 0 18px rgba(56, 189, 248, 0.5);
 }
 
-/* Botão Submit em degradê azul vibrante */
+/* Botão Submit */
 input[type="submit"] {
     width: 100%;
     margin-top: 12px;
@@ -141,42 +137,65 @@ input[type="submit"]:active {
     transform: translateY(1px);
 }
 
-/* Caixa do Resultado (#sorteado) */
+/* Caixa do Resultado EM EVIDÊNCIA */
 #sorteado {
     position: relative;
-    z-index: 1;
+    z-index: 2;
     width: 100%;
-    max-width: 420px;
-    min-height: 75px;
-    padding: 20px 25px;
-    border-radius: 20px;
-    background: linear-gradient(135deg, rgba(14, 165, 233, 0.22), rgba(30, 58, 138, 0.45));
-    backdrop-filter: blur(12px);
-    border: 1.5px solid #7dd3fc;
-    color: #e0f2fe;
+    max-width: 440px;
+    min-height: 115px;
+    margin-top: 10px;
+    padding: 28px 30px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, rgba(2, 132, 199, 0.85), rgba(30, 58, 138, 0.92));
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 2.5px solid #7dd3fc;
+    box-shadow: 
+        0 0 35px rgba(56, 189, 248, 0.65),
+        0 15px 35px rgba(2, 6, 23, 0.85),
+        inset 0 0 20px rgba(186, 230, 253, 0.35);
+    color: #ffffff;
     font-family: 'Cinzel Decorative', serif;
-    font-size: 1.7rem;
-    letter-spacing: 1.5px;
+    font-size: 2.8rem;
+    font-weight: 700;
+    letter-spacing: 3px;
     text-align: center;
+    text-shadow: 
+        0 0 15px #38bdf8,
+        0 0 30px #0284c7,
+        0 4px 10px rgba(0, 0, 0, 0.6);
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
-    text-shadow: 0 0 12px rgba(56, 189, 248, 0.8);
-    box-shadow: 0 10px 30px rgba(2, 6, 23, 0.6);
-    animation: brilhoSuave 0.4s ease-out;
+    animation: destaqueResultado 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
-/* Esconde a caixa enquanto não houver resultado */
+#sorteado::before {
+    content: "✦ RESULTADO SORTEADO ✦";
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #bae6fd;
+    margin-bottom: 8px;
+    text-shadow: none;
+}
+
 #sorteado:empty {
     display: none;
 }
 
-@keyframes brilhoSuave {
-    from {
+@keyframes destaqueResultado {
+    0% {
         opacity: 0;
-        transform: scale(0.92);
+        transform: scale(0.75) translateY(15px);
     }
-    to {
+    70% {
+        transform: scale(1.05);
+    }
+    100% {
         opacity: 1;
         transform: scale(1);
     }
