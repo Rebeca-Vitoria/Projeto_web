@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de Estacionamento</title>
+    <link rel="stylesheet" href="../css/estilo_estacionamento.css" />
+    <script src="../js/scripit_estacionamento.js" defer></script>
+  </head>
+  <body>
+    <main class="container">
+      <header class="topo">
+        <div class="placa-p">P</div>
+        <div>
+          <h1>Estacionamento ParkPlus</h1>
+          <p class="subtitulo">Controle de vagas, veículos e faturamento</p>
+        </div>
+      </header>
+
+      <!-- Tabela rápida de preços -->
+      <div class="tabela-precos">
+        <span>🚗 Carro: <strong>R$ 12</strong> (+R$ 3/h extra)</span>
+        <span>🏍️ Moto: <strong>R$ 7</strong> (+R$ 2/h extra)</span>
+        <span>🚚 Caminhão: <strong>R$ 25</strong> (+R$ 5/h extra)</span>
+      </div>
+
+      <!-- Painel de Resumo -->
+      <section class="painel-resumo">
+        <div class="card-info">
+          <span>Vagas Livres</span>
+          <strong id="vagas-livres">10</strong>
+        </div>
+        <div class="card-info">
+          <span>Veículos Guardados</span>
+          <strong id="veiculos-guardados">0</strong>
+        </div>
+        <div class="card-info destaque-valor">
+          <span>Valores Obtidos</span>
+          <strong id="valor-total">R$ 0,00</strong>
+        </div>
+      </section>
+
+      <!-- Formulário de Entrada -->
+      <form id="form-entrada" class="formulario">
+        <input
+          type="text"
+          id="placa"
+          placeholder="Placa (ex: ABC-1234)"
+          maxlength="8"
+          required
+        />
+
+        <select id="tipo-veiculo">
+          <option value="carro">🚗 Carro</option>
+          <option value="moto">🏍️ Moto</option>
+          <option value="caminhao">🚚 Caminhão</option>
+        </select>
+
+        <input
+          type="number"
+          id="horas"
+          placeholder="Tempo (horas)"
+          min="1"
+          step="1"
+          required
+        />
+
+        <button type="submit">Registrar Entrada</button>
+      </form>
+
+      <p id="aviso" class="aviso"></p>
+
+      <!-- Lista de Veículos Estacionados -->
+      <section class="lista-section">
+        <h2>🚘 Veículos no Pátio</h2>
+        <div id="lista-veiculos" class="lista-veiculos"></div>
+      </section>
+    </main>
+  </body>
+</html>

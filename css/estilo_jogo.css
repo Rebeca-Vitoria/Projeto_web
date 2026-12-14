@@ -1,0 +1,174 @@
+/* Importando fontes diferentes e bonitas do Google Fonts */
+@import url('https://googleapis.com');
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fundo da página com degradê suave de azul, lilás e rosa bebê */
+body {
+  font-family: 'Quicksand', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 40%, #e0c3fc 75%, #ffdde1 100%);
+  color: #1e3a8a; /* Azul marinho suave para leitura */
+}
+
+/* Cartão principal do jogo */
+.container {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  border: 3px solid #bae6fd; /* Borda azul claro */
+  border-radius: 28px;
+  padding: 35px 30px;
+  max-width: 460px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(59, 130, 246, 0.2), 0 5px 15px rgba(192, 132, 252, 0.25);
+}
+
+/* Título principal com fonte arredondada e divertida */
+h1 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 2rem;
+  color: #2563eb; /* Azul vibrante */
+  text-shadow: 2px 2px 0px #fbcfe8; /* Sombra rosa bebê */
+  margin-bottom: 8px;
+}
+
+/* Subtítulo logo abaixo do H1 */
+.container > p {
+  font-family: 'Pacifico', cursive;
+  font-size: 1.2rem;
+  color: #9333ea; /* Roxo lilás */
+  margin-bottom: 25px;
+}
+
+/* Títulos secundários (Escolha o nível, Vamos jogar, etc.) */
+h2 {
+  font-family: 'Fredoka', sans-serif;
+  color: #1d4ed8;
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+}
+
+h3 {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 700;
+  color: #6b21a8; /* Lilás escuro */
+  margin: 18px 0 10px;
+  font-size: 1.05rem;
+}
+
+/* Seletor de nível e campo de digitar número */
+select,
+input[type="number"] {
+  width: 100%;
+  padding: 12px 16px;
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1e40af;
+  background-color: #f0f9ff; /* Azul bem clarinho */
+  border: 2px solid #93c5fd;
+  border-radius: 16px;
+  outline: none;
+  text-align: center;
+  transition: all 0.3s ease;
+  margin-bottom: 15px;
+}
+
+select:focus,
+input[type="number"]:focus {
+  border-color: #f472b6; /* Rosa bebê mais forte ao clicar */
+  box-shadow: 0 0 10px rgba(244, 114, 182, 0.35);
+  background-color: #ffffff;
+}
+
+/* Estilo base para todos os botões */
+button {
+  width: 100%;
+  padding: 13px 20px;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.05rem;
+  letter-spacing: 0.5px;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  margin-bottom: 10px;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+/* Botão PLAY e Botão Adivinhar (Azul com toque lilás) */
+#inicio button,
+.entrada button {
+  background: linear-gradient(135deg, #3b82f6 0%, #6366f1 50%, #a855f7 100%);
+  color: #ffffff;
+  box-shadow: 0 6px 15px rgba(59, 130, 246, 0.35);
+}
+
+/* Caixinha de Vidas e Ajudas */
+.informacoes {
+  display: flex;
+  justify-content: space-around;
+  background: linear-gradient(90deg, #e0f2fe 0%, #fce7f3 100%); /* Azul claro para rosa bebê */
+  border: 2px dashed #c084fc; /* Borda tracejada lilás */
+  border-radius: 16px;
+  padding: 12px;
+  margin-bottom: 18px;
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
+/* Mensagem principal do jogo */
+#mensagem {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0284c7; /* Azul céu */
+  background-color: #f8fafc;
+  padding: 10px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+/* Botões de Ajuda (Tons suaves de lilás e azul pastel) */
+button[onclick^="ajuda"] {
+  background: linear-gradient(135deg, #dbeafe 0%, #e9d5ff 100%);
+  color: #581c87;
+  border: 2px solid #d8b4fe;
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+/* Caixa de resultado (Vitória ou Derrota) */
+#resultado {
+  margin: 15px 0;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.15rem;
+  color: #7e22ce;
+  min-height: 24px;
+}
+
+/* Botão Jogar Novamente (Rosa bebê com detalhe lilás) */
+#btnReiniciar {
+  background: linear-gradient(135deg, #f9a8d4 0%, #f472b6 50%, #c084fc 100%);
+  color: #ffffff;
+  margin-top: 8px;
+  box-shadow: 0 6px 15px rgba(244, 114, 182, 0.35);
+}

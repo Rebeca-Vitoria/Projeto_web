@@ -1,0 +1,268 @@
+@import url('https://googleapis.com');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fundo em degradê azul-asfalto elegante */
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #1e3a8a 100%);
+  color: #1e293b;
+}
+
+/* Cartão principal com faixa amarela de estacionamento no topo */
+.container {
+  background: #ffffff;
+  border-top: 8px solid #facc15;
+  border-radius: 22px;
+  padding: 32px 28px;
+  max-width: 720px;
+  width: 100%;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+/* Cabeçalho com placa azul de "P" */
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.placa-p {
+  width: 52px;
+  height: 52px;
+  background: #1d4ed8;
+  color: #ffffff;
+  border: 3px solid #93c5fd;
+  border-radius: 12px;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(29, 78, 216, 0.3);
+}
+
+h1 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.75rem;
+  color: #0f172a;
+}
+
+.subtitulo {
+  color: #64748b;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Faixa informativa com os valores */
+.tabela-precos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  background: #fefce8;
+  border: 1px dashed #eab308;
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin-bottom: 22px;
+  font-size: 0.85rem;
+  color: #713f12;
+}
+
+/* Painel de Resumo */
+.painel-resumo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.card-info {
+  background: #f1f5f9;
+  border: 2px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 15px 10px;
+  text-align: center;
+}
+
+.card-info span {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #475569;
+  margin-bottom: 6px;
+}
+
+.card-info strong {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.5rem;
+  color: #1e3a8a;
+}
+
+/* Destaque azul-marinho e amarelo para o faturamento */
+.destaque-valor {
+  background: #1e3a8a;
+  border-color: #1e3a8a;
+}
+
+.destaque-valor span {
+  color: #bfdbfe;
+}
+
+.destaque-valor strong {
+  color: #facc15;
+}
+
+/* Formulário de Entrada */
+.formulario {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: #f8fafc;
+  padding: 18px;
+  border-radius: 16px;
+  border: 2px solid #e2e8f0;
+  margin-bottom: 12px;
+}
+
+.formulario input,
+.formulario select {
+  flex: 1 1 160px;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #0f172a;
+  background: #ffffff;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#placa {
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.formulario input:focus,
+.formulario select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.formulario button {
+  flex: 1 1 100%;
+  padding: 13px 20px;
+  background: #facc15;
+  color: #0f172a;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.05rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(234, 179, 8, 0.35);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.formulario button:hover {
+  background: #eab308;
+  transform: translateY(-2px);
+}
+
+.aviso {
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #dc2626;
+  min-height: 22px;
+  margin-bottom: 12px;
+}
+
+/* Lista de Veículos no Pátio */
+.lista-section h2 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.2rem;
+  color: #0f172a;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #f1f5f9;
+}
+
+.lista-veiculos {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.item-veiculo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 6px solid #1d4ed8;
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.dados-veiculo strong {
+  font-size: 1rem;
+  color: #0f172a;
+}
+
+.dados-veiculo p {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-top: 3px;
+  font-weight: 600;
+}
+
+.acoes-veiculo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.valor-cobrado {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.15rem;
+  color: #15803d;
+}
+
+.btn-sair {
+  padding: 8px 14px;
+  background: #e2e8f0;
+  color: #1e293b;
+  border: none;
+  border-radius: 8px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-sair:hover {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+@media (max-width: 600px) {
+  .painel-resumo {
+    grid-template-columns: 1fr;
+  }
+}

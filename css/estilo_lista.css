@@ -1,0 +1,156 @@
+@import url('https://googleapis.com');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #bae6fd 0%, #e0c3fc 55%, #fce7f3 100%);
+  color: #1e3a8a;
+}
+
+.container {
+  background: #ffffff;
+  border: 3px solid #93c5fd;
+  border-radius: 24px;
+  padding: 30px;
+  max-width: 560px;
+  width: 100%;
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.15);
+}
+
+h1 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.8rem;
+  color: #1d4ed8;
+  margin-bottom: 20px;
+}
+
+/* Formulário superior */
+.formulario {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  background: #f0f9ff;
+  padding: 15px;
+  border-radius: 16px;
+  border: 2px solid #bae6fd;
+  margin-bottom: 25px;
+}
+
+.formulario label {
+  font-weight: 700;
+  color: #1e40af;
+}
+
+.formulario input {
+  flex: 1;
+  min-width: 150px;
+  padding: 10px 12px;
+  border: 2px solid #93c5fd;
+  border-radius: 10px;
+  font-family: 'Quicksand', sans-serif;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.formulario input:focus {
+  border-color: #a855f7;
+}
+
+.formulario select {
+  padding: 10px 12px;
+  border: 2px solid #93c5fd;
+  border-radius: 10px;
+  background: #ffffff;
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 700;
+  color: #1e3a8a;
+  cursor: pointer;
+}
+
+.formulario button {
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #3b82f6, #9333ea);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: transform 0.2s, filter 0.2s;
+}
+
+.formulario button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+/* Listas por categoria */
+.bloco-categoria {
+  margin-bottom: 20px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: #f8fafc;
+  border-left: 5px solid #60a5fa;
+}
+
+.bloco-categoria h2 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.15rem;
+  color: #4338ca;
+  margin-bottom: 8px;
+}
+
+ol {
+  padding-left: 22px;
+}
+
+ol li {
+  padding: 5px 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+/* Texto clicável para riscar item comprado */
+.texto-item {
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.texto-item:hover {
+  color: #2563eb;
+}
+
+.comprado {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+/* Botão X para excluir */
+.btn-excluir {
+  background: none;
+  border: none;
+  color: #f43f5e;
+  font-weight: 700;
+  font-size: 1rem;
+  margin-left: 10px;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.btn-excluir:hover {
+  background: #ffe4e6;
+}
